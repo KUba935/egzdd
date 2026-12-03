@@ -16,9 +16,20 @@
             <form action="index.php" method="POST">
                 <label><input>Policjant</label>
                 <label><input>Ratownik</label>
-                <button></button>
+                <button>Pokaż</button>
+            </form>
+        </section>
+        <section class="prawo">
+            <h2>Nowe zgłoszenie</h2>
+            <form action="index.php" method="POST">
+                <label>Wybierz id osoby z listy</label>
+                <input type="number">
+                <button>Dodaj zgłoszenie</button>
             </form>
         </section>
     </main>
+    <footer>
+        <p>Stronę wykonał: Jakub Kramarczuk</p>
+    </footer>
 </body>
 </html>
