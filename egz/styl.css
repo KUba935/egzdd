@@ -59,7 +59,9 @@ ul{
     list-style-type: none;
 }
 li{
+    display: flex;
     padding: 10px;
+    justify-content: space-between;
 }
 li:nth-child(even){
     background-color:  #DDCADD;
