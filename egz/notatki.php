@@ -5,8 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Planer zadań</title>
     <link rel="stylesheet" href="styl.css">
+    <script defer src="script.js"></script>
 </head>
 <body>
+    <aside>
+        <img src="obraz.jpg" alt="notatki">
+    </aside>
+    
     <header>
         <h1>Moje zadania</h1>
     </header>
@@ -14,9 +19,6 @@
         <input type="text" placeholder="Dodaj zdanie...">
         <button>Dodaj</button>
     </nav>
-    <aside>
-        <img src="obraz.jpg" alt="notatki">
-    </aside>
     <main>
         <ul>
         <li>Wyprowadzić psa <button>Wykonane</button></li>
